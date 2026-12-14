@@ -1,5 +1,3 @@
-
-@'
 # 🎓 Placement & Recruitment Analytics using PySpark
 
 A data engineering and analytics project that processes student, assessment, company, and placement application data using **Apache PySpark** and presents insights through an interactive **Streamlit dashboard**.
