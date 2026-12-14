@@ -53,25 +53,15 @@ Department-wise placement performance and comparisons.
 
 ![Department Analytics](placement_analytics/ui_screenshots/departments.png)
 
-### 3. Company Analytics
 
-Company-level recruitment statistics and top-N analysis.
-
-![Company Analytics](placement_analytics/ui_screenshots/companies.png)
-
-### 4. Student Explorer
+### 3. Student Explorer
 
 Search student profiles, filter records, and inspect application details.
 
 ![Student Explorer](placement_analytics/ui_screenshots/student_explorer.png)
 
-### 5. Data Quality
 
-Explore data-quality reports and validation results.
-
-![Data Quality](placement_analytics/ui_screenshots/data_quality.png)
-
-### 6. Spark SQL Console
+### 4. Spark SQL Console
 
 Execute SQL queries against processed datasets.
 
@@ -85,33 +75,17 @@ Execute SQL queries against processed datasets.
 
 ![Schemas and Row Counts](placement_analytics/screenshots/01_schemas_and_row_counts.png)
 
-### 2. Data Quality and Cleaning
-
-![Data Quality Report](placement_analytics/screenshots/02_data_quality_report.png)
-
-### 3. Dataset Joins
-
-![Dataset Joins](placement_analytics/screenshots/03_joins.png)
-
-### 4. DataFrame Aggregations
-
-![DataFrame Aggregations](placement_analytics/screenshots/04_dataframe_aggregations.png)
-
-### 5. Spark SQL Reports
+### 2. Spark SQL Reports
 
 ![Spark SQL Reports](placement_analytics/screenshots/05_spark_sql_reports.png)
 
-### 6. Window Functions and Rankings
+### 3. Window Functions and Rankings
 
 ![Window Rankings](placement_analytics/screenshots/06_window_rankings.png)
 
-### 7. Top-N and Monthly Trend Enhancements
+### 4. Top-N and Monthly Trend Enhancements
 
 ![Enhancements](placement_analytics/screenshots/07_enhancements_topn_trend.png)
-
-### 8. Unit Test Results
-
-![Unit Tests](placement_analytics/screenshots/08_unit_tests.png)
 
 ---
 
