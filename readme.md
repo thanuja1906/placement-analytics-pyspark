@@ -1,4 +1,4 @@
-﻿# ðŸŽ“ Placement & Recruitment Analytics using PySpark
+# Placement & Recruitment Analytics using PySpark
 
 An end-to-end data engineering and analytics project that processes student, assessment, company, and placement application data using **Apache PySpark** and presents insights through an interactive **Streamlit dashboard**.
 
@@ -8,7 +8,7 @@ The project demonstrates data cleaning, validation, joins, aggregations, Spark S
 
 ---
 
-## ðŸš€ Key Features
+## Key Features
 
 - **Data Engineering:** End-to-end PySpark pipeline.
 - **Data Cleaning:** Handles duplicates, missing values, invalid records, and inconsistent department names.
@@ -24,7 +24,7 @@ The project demonstrates data cleaning, validation, joins, aggregations, Spark S
 
 ---
 
-## ðŸ› ï¸ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -39,7 +39,7 @@ The project demonstrates data cleaning, validation, joins, aggregations, Spark S
 
 ---
 
-## ðŸ“Š Application Screenshots
+## Application Screenshots
 
 ### 1. Main Dashboard
 
@@ -79,7 +79,7 @@ Execute SQL queries against processed datasets.
 
 ---
 
-## âš™ï¸ PySpark Pipeline Implementation
+## PySpark Pipeline Implementation
 
 ### 1. Schemas and Row Counts
 
@@ -115,72 +115,72 @@ Execute SQL queries against processed datasets.
 
 ---
 
-## ðŸ“ Project Structure
+## Project Structure
 
 ```text
 placement_analytics/
-â”‚
-â”œâ”€â”€ .streamlit/
-â”‚   â””â”€â”€ config.toml
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ students.csv
-â”‚   â”œâ”€â”€ assessments.csv
-â”‚   â”œâ”€â”€ companies.csv
-â”‚   â””â”€â”€ applications.csv
-â”‚
-â”œâ”€â”€ output/
-â”‚   â”œâ”€â”€ csv/
-â”‚   â”‚   â”œâ”€â”€ applications_enriched/
-â”‚   â”‚   â”œâ”€â”€ company_summary/
-â”‚   â”‚   â”œâ”€â”€ data_quality_report/
-â”‚   â”‚   â”œâ”€â”€ department_summary/
-â”‚   â”‚   â”œâ”€â”€ monthly_trend/
-â”‚   â”‚   â”œâ”€â”€ overall_summary/
-â”‚   â”‚   â”œâ”€â”€ quarantined_applications/
-â”‚   â”‚   â”œâ”€â”€ students_not_applied/
-â”‚   â”‚   â”œâ”€â”€ student_profile/
-â”‚   â”‚   â”œâ”€â”€ top_n_companies/
-â”‚   â”‚   â””â”€â”€ top_students_by_dept/
-â”‚   â”‚
-â”‚   â””â”€â”€ parquet/
-â”‚       â””â”€â”€ applications_enriched/
-â”‚           â””â”€â”€ department=...
-â”‚
-â”œâ”€â”€ screenshots/
-â”‚   â”œâ”€â”€ 01_schemas_and_row_counts.png
-â”‚   â”œâ”€â”€ 02_data_quality_report.png
-â”‚   â”œâ”€â”€ 03_joins.png
-â”‚   â”œâ”€â”€ 04_dataframe_aggregations.png
-â”‚   â”œâ”€â”€ 05_spark_sql_reports.png
-â”‚   â”œâ”€â”€ 06_window_rankings.png
-â”‚   â”œâ”€â”€ 07_enhancements_topn_trend.png
-â”‚   â””â”€â”€ 08_unit_tests.png
-â”‚
-â”œâ”€â”€ ui_screenshots/
-â”‚   â”œâ”€â”€ dashboard.png
-â”‚   â”œâ”€â”€ departments.png
-â”‚   â”œâ”€â”€ companies.png
-â”‚   â”œâ”€â”€ student_explorer.png
-â”‚   â”œâ”€â”€ data_quality.png
-â”‚   â””â”€â”€ sql_console.png
-â”‚
-â”œâ”€â”€ app.py
-â”œâ”€â”€ streamlit_app.py
-â”œâ”€â”€ generate_data.py
-â”œâ”€â”€ cleaning.py
-â”œâ”€â”€ placement_pipeline.py
-â”œâ”€â”€ test_cleaning.py
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ VALIDATION_NOTES.md
-â”œâ”€â”€ VIVA_QA.md
-â”œâ”€â”€ test_results.txt
-â””â”€â”€ README.md
+|
+|-- .streamlit/
+|   |-- config.toml
+|
+|-- data/
+|   |-- students.csv
+|   |-- assessments.csv
+|   |-- companies.csv
+|   |-- applications.csv
+|
+|-- output/
+|   |-- csv/
+|   |   |-- applications_enriched/
+|   |   |-- company_summary/
+|   |   |-- data_quality_report/
+|   |   |-- department_summary/
+|   |   |-- monthly_trend/
+|   |   |-- overall_summary/
+|   |   |-- quarantined_applications/
+|   |   |-- students_not_applied/
+|   |   |-- student_profile/
+|   |   |-- top_n_companies/
+|   |   |-- top_students_by_dept/
+|   |
+|   |-- parquet/
+|       |-- applications_enriched/
+|           |-- department=...
+|
+|-- screenshots/
+|   |-- 01_schemas_and_row_counts.png
+|   |-- 02_data_quality_report.png
+|   |-- 03_joins.png
+|   |-- 04_dataframe_aggregations.png
+|   |-- 05_spark_sql_reports.png
+|   |-- 06_window_rankings.png
+|   |-- 07_enhancements_topn_trend.png
+|   |-- 08_unit_tests.png
+|
+|-- ui_screenshots/
+|   |-- dashboard.png
+|   |-- departments.png
+|   |-- companies.png
+|   |-- student_explorer.png
+|   |-- data_quality.png
+|   |-- sql_console.png
+|
+|-- app.py
+|-- streamlit_app.py
+|-- generate_data.py
+|-- cleaning.py
+|-- placement_pipeline.py
+|-- test_cleaning.py
+|-- requirements.txt
+|-- VALIDATION_NOTES.md
+|-- VIVA_QA.md
+|-- test_results.txt
+|-- README.md
 ```
 
 ---
 
-## â–¶ï¸ Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -188,32 +188,32 @@ placement_analytics/
 - Java 11, 17, or 21
 - pip
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/thanuja1906/placement-analytics-pyspark.git
-cd placement-analytics-pyspark
+cd placement-analytics-pyspark/placement_analytics
 ```
 
-### 2. Install dependencies
+### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Generate synthetic datasets
+### 3. Generate Synthetic Datasets
 
 ```bash
 python generate_data.py
 ```
 
-### 4. Run the PySpark pipeline
+### 4. Run the PySpark Pipeline
 
 ```bash
 python placement_pipeline.py
 ```
 
-### 5. Launch the Streamlit dashboard
+### 5. Launch the Streamlit Dashboard
 
 ```bash
 streamlit run streamlit_app.py
@@ -223,7 +223,7 @@ Open the local URL displayed in the terminal, usually:
 
 `http://localhost:8501`
 
-### Alternative: Command-line application
+### Alternative: Command-Line Application
 
 ```bash
 python app.py
@@ -231,7 +231,7 @@ python app.py
 
 ---
 
-## ðŸ§¹ Data Cleaning and Validation
+## Data Cleaning and Validation
 
 The pipeline applies the following rules:
 
@@ -245,11 +245,11 @@ The pipeline applies the following rules:
 
 ---
 
-## ðŸ“ˆ Analytics and Business Rules
+## Analytics and Business Rules
 
 | Metric | Definition |
 |---|---|
-| Eligible Student | CGPA â‰¥ 6.0 and backlogs â‰¤ 1 |
+| Eligible Student | CGPA >= 6.0 and backlogs <= 1 |
 | Placed Student | Student with at least one Selected application |
 | Placement Rate | Placed students / total students |
 | Company Selection Rate | Selected applications / total applications |
@@ -258,7 +258,7 @@ The pipeline also produces department rankings, top-N company reports, monthly t
 
 ---
 
-## ðŸ§ª Run Unit Tests
+## Run Unit Tests
 
 ```bash
 python -m unittest test_cleaning -v
@@ -268,7 +268,7 @@ The test suite validates reusable data-cleaning functions.
 
 ---
 
-## ðŸ“‚ Generated Outputs
+## Generated Outputs
 
 - **CSV reports:** `output/csv/`
 - **Enriched Parquet dataset:** `output/parquet/applications_enriched/`
@@ -278,7 +278,7 @@ The test suite validates reusable data-cleaning functions.
 
 ---
 
-## ðŸŽ¯ Learning Outcomes
+## Learning Outcomes
 
 - Building an end-to-end data engineering pipeline.
 - Processing structured datasets using Apache Spark.
@@ -290,7 +290,7 @@ The test suite validates reusable data-cleaning functions.
 
 ---
 
-## ðŸ‘©â€ðŸ’» Author
+## Author
 
 **Thanuja Apuri**
 
@@ -299,6 +299,4 @@ The test suite validates reusable data-cleaning functions.
 
 ---
 
-*Placement & Recruitment Analytics â€” PySpark Data Engineering Project*
-'@ | Set-Content -Path README.md -Encoding UTF8
-
+*Placement and Recruitment Analytics - PySpark Data Engineering Project*
